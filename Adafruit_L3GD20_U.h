@@ -21,6 +21,7 @@
 #define L3GD20_POLL_TIMEOUT (100) //!< Maximum number of read attempts
 #define L3GD20_ID (0xD4)          //!< L3GD20 ID
 #define L3GD20H_ID (0xD7)         //!< L3GD20H ID
+#define I3G4250D_ID (0xD3)        //!< I3G4250D ID
 // Sesitivity values from the mechanical characteristics in the datasheet.
 #define GYRO_SENSITIVITY_250DPS (0.00875F) //!< Sensitivity at 250 dps
 #define GYRO_SENSITIVITY_500DPS (0.0175F)  //!< Sensitivity at 500 dps
@@ -124,7 +125,7 @@ typedef struct l3gd20Data_s {
 /// @private
 class Adafruit_L3GD20 {
 public:
-  Adafruit_L3GD20(int8_t cs, int8_t mosi, int8_t miso, int8_t clk);
+  Adafruit_L3GD20(int8_t cs, int8_t miso, int8_t mosi, int8_t clk);
   Adafruit_L3GD20(void);
 
   bool begin(l3gd20Range_t rng = GYRO_RANGE_250DPS, byte addr = L3GD20_ADDRESS);

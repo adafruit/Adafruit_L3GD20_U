@@ -144,7 +144,7 @@ bool Adafruit_L3GD20_Unified::begin(gyroRange_t rng, TwoWire *theWire) {
      for correct address and that the IC is properly connected */
   uint8_t id = read8(GYRO_REGISTER_WHO_AM_I);
   // Serial.println(id, HEX);
-  if ((id != L3GD20_ID) && (id != L3GD20H_ID)) {
+  if ((id != L3GD20_ID) && (id != L3GD20H_ID) && (id != I3G4250D_ID)) {
     return false;
   }
 
@@ -449,7 +449,7 @@ bool Adafruit_L3GD20::begin(l3gd20Range_t rng, byte addr) {
      for correct address and that the IC is properly connected */
   uint8_t id = read8(GYRO_REGISTER_WHO_AM_I);
   // Serial.println(id, HEX);
-  if ((id != L3GD20_ID) && (id != L3GD20H_ID)) {
+  if ((id != L3GD20_ID) && (id != L3GD20H_ID) && (id != I3G4250D_ID)) {
     return false;
   }
 
